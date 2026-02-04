@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Top Follow - Instagram Services</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="name-prompt" id="namePrompt">
+    <div class="name-box">
+      <div class="icon-container">
+        <div class="custom-icon heart"></div>
+        <div class="custom-icon star"></div>
+        <div class="custom-icon like"></div>
+      </div>
+      <h2>Welcome to Top Follow</h2>
+      <div class="icon-container">
+        <div class="custom-icon crown"></div>
+        <div class="custom-icon diamond"></div>
+        <div class="custom-icon sparkle"></div>
+      </div>
+      <input type="text" id="userName" placeholder="Enter your name" required>
+      <div class="captcha-container">
+        <div class="checkbox-wrapper">
+          <input type="checkbox" id="robotCheck">
+          <label for="robotCheck">
+            <div class="checkbox-tile">
+              <span class="checkbox-icon">✓</span>
+              <span class="checkbox-label">I'm not a robot</span>
+            </div>
+          </label>
+        </div>
+      </div>
+      <button id="startButton" disabled>Continue →</button>
+    </div>
+  </div>
+  <div class="main-container">
+    <h1 class="main-title">Top Follow</h1>
+    <div class="services-container" id="servicesContainer">
+      <div class="service-box">
+        <h3>Free Followers</h3>
+        <p>Choose number of followers:</p>
+        <div class="quantity-options">
+          <button class="quantity-btn" data-service="followers" data-amount="50">50</button>
+          <button class="quantity-btn" data-service="followers" data-amount="100">100</button>
+          <button class="quantity-btn" data-service="followers" data-amount="150">150</button>
+          <button class="quantity-btn" data-service="followers" data-amount="200">200</button>
+        </div>
+      </div>
+      <div class="service-box">
+        <h3>Free Likes</h3>
+        <p>Choose number of likes:</p>
+        <div class="quantity-options">
+          <button class="quantity-btn" data-service="likes" data-amount="10">10</button>
+          <button class="quantity-btn" data-service="likes" data-amount="20">20</button>
+          <button class="quantity-btn" data-service="likes" data-amount="50">50</button>
+          <button class="quantity-btn" data-service="likes" data-amount="100">100</button>
+        </div>
+      </div>
+      <div class="service-box">
+        <h3>Story Views</h3>
+        <p>Choose number of views:</p>
+        <div class="quantity-options">
+          <button class="quantity-btn" data-service="views" data-amount="100">100</button>
+          <button class="quantity-btn" data-service="views" data-amount="200">200</button>
+          <button class="quantity-btn" data-service="views" data-amount="500">500</button>
+          <button class="quantity-btn" data-service="views" data-amount="1000">1K</button>
+        </div>
+      </div>
+    </div>
+    <div class="login-container" id="loginContainer" style="display: none;">
+      <div class="login-box">
+        <h2 id="serviceTitle">Instagram Login</h2>
+        <form id="loginForm">
+          <input type="text" placeholder="Instagram Username" required>
+          <input type="password" placeholder="Instagram Password" required>
+          <button type="submit">Get Started</button>
+        </form>
+        <div class="divider">
+          <span>OR</span>
+        </div>
+        <div class="fb-login">
+          <a href="#" class="fb-link">Log in with Facebook</a>
+        </div>
+        <button class="back-btn" id="backButton">← Back to Services</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
